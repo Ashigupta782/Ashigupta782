@@ -1,16 +1,14 @@
-## Hi there 👋
+## Hi there 👋 I'm Ashi Gupta
 
-<!--
-**Ashigupta782/Ashigupta782** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE Student  
+🤖 AI & Machine Learning Enthusiast   
 
-Here are some ideas to get you started:
+💡 Passionate about Artificial Intelligence, Machine Learning & Data Science  
+🔹 Working on ML models, browser automation & real-world datasets  
+🔹 Experienced in Python, Pandas, NumPy, SQL  
+🚀 Exploring Agentic AI and Browser Automation systems 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠 Skills:
+Python • Pandas • NumPy • Scikit-learn • SQL • Git  
+
+📚 Always learning, always building.
